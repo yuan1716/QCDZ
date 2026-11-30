@@ -1,0 +1,14 @@
+qcdz\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/croutine.c
+qcdz\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+qcdz\croutine.o: D:\Keil5\stm32\core\ARM\ARMCC\Bin\..\include\stddef.h
+qcdz\croutine.o: D:\Keil5\stm32\core\ARM\ARMCC\Bin\..\include\stdint.h
+qcdz\croutine.o: ../Core/Inc/FreeRTOSConfig.h
+qcdz\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+qcdz\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+qcdz\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+qcdz\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+qcdz\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+qcdz\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+qcdz\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+qcdz\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/croutine.h
+qcdz\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
